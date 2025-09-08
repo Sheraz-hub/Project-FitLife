@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workouts - FitLife</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('images/workout-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 40vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 1rem;
+            margin-top: 80px;
+        }
+
+        .workouts-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .workout-categories {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .category-card {
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .category-image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .category-content {
+            padding: 1.5rem;
+        }
+
+        .category-content h3 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .difficulty {
+            display: inline-block;
+            padding: 0.3rem 0.8rem;
+            background-color: #e74c3c;
+            color: white;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .workout-details {
+            margin: 2rem 0;
+            padding: 2rem;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+        }
+
+        .workout-details h2 {
+            color: #2c3e50;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .workout-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .workout-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .workout-card h4 {
+            color: #e74c3c;
+            margin-bottom: 0.5rem;
+        }
+
+        .workout-card p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FitLife</div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="workouts.html" class="active">Workouts</a></li>
+                <li><a href="nutrition.html">Nutrition</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Workout Programs</h1>
+            <p>Choose the perfect workout plan for your fitness goals</p>
+        </section>
+
+        <section class="workouts-container">
+            <h2 style="text-align: center; margin-bottom: 2rem; color: #2c3e50;">Workout Categories</h2>
+            
+            <div class="workout-categories">
+                <div class="category-card">
+                    <img src="images/strength.jpg" alt="Strength Training" class="category-image">
+                    <div class="category-content">
+                        <span class="difficulty">All Levels</span>
+                        <h3>Strength Training</h3>
+                        <p>Build muscle and increase your strength with our comprehensive strength training programs.</p>
+                        <a href="#strength" class="cta-button" style="display: inline-block; margin-top: 1rem;">View Program</a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <img src="images/hiit.jpg" alt="HIIT" class="category-image">
+                    <div class="category-content">
+                        <span class="difficulty">Intermediate</span>
+                        <h3>HIIT Workouts</h3>
+                        <p>Burn maximum calories in minimum time with our high-intensity interval training sessions.</p>
+                        <a href="#hiit" class="cta-button" style="display: inline-block; margin-top: 1rem;">View Program</a>
+                    </div>
+                </div>
+
+                <div class="category-card">
+                    <img src="images/yoga.jpg" alt="Yoga" class="category-image">
+                    <div class="category-content">
+                        <span class="difficulty">All Levels</span>
+                        <h3>Yoga & Flexibility</h3>
+                        <p>Improve flexibility, balance, and mindfulness with our yoga programs.</p>
+                        <a href="#yoga" class="cta-button" style="display: inline-block; margin-top: 1rem;">View Program</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="workout-details" id="strength">
+                <h2>Strength Training Program</h2>
+                <p style="text-align: center; margin-bottom: 2rem;">Our 12-week strength training program is designed to help you build muscle and increase your overall strength.</p>
+                
+                <h3 style="color: #2c3e50; margin: 2rem 0 1rem;">Sample Workout Plan</h3>
+                <div class="workout-grid">
+                    <div class="workout-card">
+                        <h4>Day 1: Upper Body</h4>
+                        <p>• Bench Press: 4x8</p>
+                        <p>• Rows: 4x10</p>
+                        <p>• Shoulder Press: 3x10</p>
+                        <p>• Bicep Curls: 3x12</p>
+                        <p>• Tricep Dips: 3x12</p>
+                    </div>
+                    <div class="workout-card">
+                        <h4>Day 2: Lower Body</h4>
+                        <p>• Squats: 4x8</p>
+                        <p>• Deadlifts: 4x8</p>
+                        <p>• Lunges: 3x10 each leg</p>
+                        <p>• Calf Raises: 3x15</p>
+                        <p>• Plank: 3x1 min</p>
+                    </div>
+                    <div class="workout-card">
+                        <h4>Day 3: Rest</h4>
+                        <p>Active recovery or complete rest day</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="workout-details" id="hiit" style="background-color: #f0f7ff;">
+                <h2>HIIT Program</h2>
+                <p style="text-align: center; margin-bottom: 2rem;">Our 8-week HIIT program is designed to maximize fat burning and improve cardiovascular health.</p>
+                
+                <h3 style="color: #2c3e50; margin: 2rem 0 1rem;">Sample HIIT Workout</h3>
+                <div class="workout-grid">
+                    <div class="workout-card">
+                        <h4>Warm-up (5 min)</h4>
+                        <p>• Jumping jacks</p>
+                        <p>• High knees</p>
+                        <p>• Arm circles</p>
+                    </div>
+                    <div class="workout-card">
+                        <h4>HIIT Circuit (Repeat 3x)</h4>
+                        <p>• Burpees: 30 sec</p>
+                        <p>• Mountain climbers: 30 sec</p>
+                        <p>• Jump squats: 30 sec</p>
+                        <p>• Plank: 30 sec</p>
+                        <p>• Rest: 1 min</p>
+                    </div>
+                    <div class="workout-card">
+                        <h4>Cool-down (5 min)</h4>
+                        <p>• Light stretching</p>
+                        <p>• Deep breathing</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 FitLife. All rights reserved.</p>
+    </footer>
+</body>
+</html>

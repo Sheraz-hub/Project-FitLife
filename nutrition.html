@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrition - FitLife</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .page-header {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('images/nutrition-bg.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 40vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 0 1rem;
+            margin-top: 80px;
+        }
+
+        .nutrition-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+
+        .nutrition-intro {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .nutrition-intro h2 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+        }
+
+        .nutrition-intro p {
+            max-width: 800px;
+            margin: 0 auto 2rem;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        .macronutrients {
+            background-color: #f9f9f9;
+            padding: 3rem 2rem;
+            border-radius: 8px;
+            margin-bottom: 3rem;
+        }
+
+        .macronutrients h3 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 2rem;
+        }
+
+        .macro-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .macro-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .macro-card h4 {
+            color: #e74c3c;
+            margin-bottom: 1rem;
+        }
+
+        .meal-plan {
+            margin: 4rem 0;
+        }
+
+        .meal-plan h3 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 2rem;
+        }
+
+        .meal-day {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            margin-bottom: 2rem;
+            overflow: hidden;
+        }
+
+        .day-header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 1rem;
+            font-weight: bold;
+        }
+
+        .meals {
+            padding: 1.5rem;
+        }
+
+        .meal {
+            margin-bottom: 1.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .meal:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .meal h5 {
+            color: #e74c3c;
+            margin-bottom: 0.5rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .meal p {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .meal-time {
+            font-size: 0.8rem;
+            background-color: #f0f0f0;
+            padding: 0.2rem 0.5rem;
+            border-radius: 4px;
+            color: #555;
+        }
+
+        .nutrition-tips {
+            background-color: #f0f7ff;
+            padding: 3rem 2rem;
+            border-radius: 8px;
+            margin-top: 4rem;
+        }
+
+        .nutrition-tips h3 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 2rem;
+        }
+
+        .tips-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .tip-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .tip-card h4 {
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .tip-card h4::before {
+            content: "•";
+            color: #e74c3c;
+            font-size: 2rem;
+            margin-right: 0.5rem;
+            line-height: 1;
+        }
+
+        .tip-card p {
+            color: #555;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">FitLife</div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="workouts.html">Workouts</a></li>
+                <li><a href="nutrition.html" class="active">Nutrition</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h1>Nutrition Guide</h1>
+            <p>Fuel your body right with our expert nutrition advice</p>
+        </section>
+
+        <section class="nutrition-container">
+            <div class="nutrition-intro">
+                <h2>Healthy Eating Made Simple</h2>
+                <p>Proper nutrition is just as important as exercise when it comes to achieving your fitness goals. Our nutrition guides are designed to help you make better food choices, understand portion sizes, and create sustainable eating habits that fit your lifestyle.</p>
+            </div>
+
+            <div class="macronutrients">
+                <h3>Understanding Macronutrients</h3>
+                <p style="text-align: center; margin-bottom: 2rem;">A balanced diet includes three main macronutrients in the right proportions.</p>
+                
+                <div class="macro-cards">
+                    <div class="macro-card">
+                        <h4>Proteins</h4>
+                        <p>Essential for muscle repair and growth. Found in chicken, fish, eggs, beans, and dairy products.</p>
+                        <p><strong>Recommended:</strong> 1.6-2.2g per kg of body weight for active individuals.</p>
+                    </div>
+                    <div class="macro-card">
+                        <h4>Carbohydrates</h4>
+                        <p>Your body's primary energy source. Choose complex carbs like whole grains, fruits, and vegetables.</p>
+                        <p><strong>Recommended:</strong> 45-65% of your daily calorie intake.</p>
+                    </div>
+                    <div class="macro-card">
+                        <h4>Fats</h4>
+                        <p>Important for hormone production and nutrient absorption. Focus on healthy fats from avocados, nuts, and olive oil.</p>
+                        <p><strong>Recommended:</strong> 20-35% of your daily calorie intake.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="meal-plan">
+                <h3>Sample Meal Plan</h3>
+                <p style="text-align: center; margin-bottom: 2rem;">A balanced day of eating for optimal energy and performance.</p>
+                
+                <div class="meal-day">
+                    <div class="day-header">Day 1 - Balanced Nutrition</div>
+                    <div class="meals">
+                        <div class="meal">
+                            <h5>Breakfast <span class="meal-time">8:00 AM</span></h5>
+                            <p>Oatmeal with banana, almond butter, and chia seeds. Scrambled eggs with spinach.</p>
+                        </div>
+                        <div class="meal">
+                            <h5>Mid-Morning Snack <span class="meal-time">11:00 AM</span></h5>
+                            <p>Greek yogurt with mixed berries and a handful of almonds.</p>
+                        </div>
+                        <div class="meal">
+                            <h5>Lunch <span class="meal-time">1:30 PM</span></h5>
+                            <p>Grilled chicken salad with mixed greens, quinoa, avocado, cherry tomatoes, and balsamic vinaigrette.</p>
+                        </div>
+                        <div class="meal">
+                            <h5>Afternoon Snack <span class="meal-time">4:00 PM</span></h5>
+                            <p>Protein smoothie with banana, spinach, protein powder, and almond milk.</p>
+                        </div>
+                        <div class="meal">
+                            <h5>Dinner <span class="meal-time">7:00 PM</span></h5>
+                            <p>Baked salmon with roasted sweet potatoes and steamed broccoli.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nutrition-tips">
+                <h3>Nutrition Tips for Success</h3>
+                <div class="tips-grid">
+                    <div class="tip-card">
+                        <h4>Stay Hydrated</h4>
+                        <p>Drink at least 2-3 liters of water daily. Proper hydration is essential for metabolism and overall health.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4>Plan Your Meals</h4>
+                        <p>Meal prepping helps you make healthier choices and avoid impulsive eating.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4>Eat Mindfully</h4>
+                        <p>Pay attention to your hunger cues and eat slowly to improve digestion and satisfaction.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4>Balance Your Plate</h4>
+                        <p>Fill half your plate with vegetables, one-quarter with lean protein, and one-quarter with whole grains.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4>Don't Skip Meals</h4>
+                        <p>Regular meals help maintain stable blood sugar levels and prevent overeating.</p>
+                    </div>
+                    <div class="tip-card">
+                        <h4>Limit Processed Foods</h4>
+                        <p>Focus on whole, unprocessed foods that provide more nutrients and fewer additives.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 FitLife. All rights reserved.</p>
+    </footer>
+</body>
+</html>
